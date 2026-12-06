@@ -47,3 +47,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 <!-- oct22-changelog-sync -->
 <!-- oct23-changelog -->
 <!-- oct24-changelog -->
+<!-- dec06-changelog -->
