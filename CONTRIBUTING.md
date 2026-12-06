@@ -82,3 +82,4 @@ Thank you for contributing! 🎉
 <!-- oct22-guidelines -->
 <!-- oct23-pr-flow -->
 <!-- oct24-contrib -->
+<!-- dec06-contrib -->
