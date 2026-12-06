@@ -64,3 +64,4 @@ Project LOOP provides a highly professional, scalable solution for transforming 
 <!-- oct22-doc-layout -->
 <!-- oct23-arch -->
 <!-- oct24-doc-sections -->
+<!-- dec06-arch -->
