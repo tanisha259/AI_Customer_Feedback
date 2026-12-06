@@ -238,22 +238,3 @@ This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md
 
 ---
 *If you like this project, please give it a ⭐️!*
-
-<!-- Project documentation -->
-
-
-<!-- update -->
-<!-- main-review -->
-<!-- structure-review -->
-<!-- oct-review -->
-<!-- doc-update -->
-<!-- oct2-review -->
-<!-- oct13-docs -->
-<!-- oct20-review -->
-<!-- oct22-readme-review -->
-<!-- oct23-features -->
-<!-- oct23-troubleshooting -->
-<!-- oct24-overview -->
-<!-- oct24-api-docs -->
-<!-- dec06-overview -->
-<!-- dec06-deployment -->
